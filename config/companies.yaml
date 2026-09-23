@@ -1,0 +1,46 @@
+- {name: Xendit, ats: greenhouse, slug: xendit, country: ID, known_sponsor: false}
+- {name: Ninja Van, ats: lever, slug: ninjavan, country: SG, known_sponsor: false}
+- {name: GovTech Singapore, ats: greenhouse, slug: govtech, country: SG, known_sponsor: false}
+- {name: Trust Bank, ats: greenhouse, slug: trustbank, country: SG, known_sponsor: false}
+- {name: Thunes, ats: greenhouse, slug: thunes, country: SG, known_sponsor: false}
+- {name: MoneySmart, ats: greenhouse, slug: moneysmart, country: SG, known_sponsor: false}
+- {name: Coinhako, ats: ashby, slug: coinhako, country: SG, known_sponsor: false}
+- {name: Airwallex, ats: ashby, slug: airwallex, country: SG, known_sponsor: true}
+- {name: Agoda, ats: greenhouse, slug: agoda, country: TH, known_sponsor: true}
+- {name: Woven by Toyota, ats: lever, slug: woven-by-toyota, country: JP, known_sponsor: true}
+- {name: PayPay, ats: greenhouse, slug: paypay, country: JP, known_sponsor: true}
+- {name: Appier, ats: greenhouse, slug: appier, country: TW, known_sponsor: false}
+
+- {name: Adyen, ats: greenhouse, slug: adyen, country: NL, known_sponsor: true}
+- {name: Bird, ats: greenhouse, slug: bird, country: NL, known_sponsor: true}
+- {name: Catawiki, ats: greenhouse, slug: catawiki, country: NL, known_sponsor: true}
+- {name: Flow Traders, ats: greenhouse, slug: flowtraders, country: NL, known_sponsor: true}
+- {name: IMC, ats: greenhouse, slug: imc, country: NL, known_sponsor: true}
+- {name: Mollie, ats: ashby, slug: mollie, country: NL, known_sponsor: true}
+- {name: N26, ats: greenhouse, slug: n26, country: DE, known_sponsor: true}
+- {name: Celonis, ats: greenhouse, slug: celonis, country: DE, known_sponsor: true}
+- {name: DeepL, ats: ashby, slug: deepl, country: DE, known_sponsor: true}
+- {name: GetYourGuide, ats: greenhouse, slug: getyourguide, country: DE, known_sponsor: true}
+- {name: HelloFresh, ats: greenhouse, slug: hellofresh, country: DE, known_sponsor: true}
+- {name: Helsing, ats: greenhouse, slug: helsing, country: DE, known_sponsor: true}
+- {name: SumUp, ats: greenhouse, slug: sumup, country: DE, known_sponsor: true}
+- {name: Doctolib, ats: ashby, slug: doctolib, country: FR, known_sponsor: false}
+- {name: Spotify, ats: lever, slug: spotify, country: SE, known_sponsor: true}
+- {name: Wolt, ats: greenhouse, slug: wolt, country: FI, known_sponsor: true}
+
+- {name: Monzo, ats: greenhouse, slug: monzo, country: GB, known_sponsor: true}
+- {name: Trustpilot, ats: greenhouse, slug: trustpilot, country: GB, known_sponsor: false}
+- {name: Intercom, ats: greenhouse, slug: intercom, country: IE, known_sponsor: true}
+- {name: Wayve, ats: ashby, slug: wayve, country: GB, known_sponsor: true}
+- {name: Synthesia, ats: ashby, slug: synthesia, country: GB, known_sponsor: true}
+- {name: ElevenLabs, ats: ashby, slug: elevenlabs, country: GB, known_sponsor: true}
+
+- {name: Stripe, ats: greenhouse, slug: stripe, country: US, known_sponsor: true}
+- {name: Databricks, ats: greenhouse, slug: databricks, country: US, known_sponsor: true}
+- {name: Datadog, ats: greenhouse, slug: datadog, country: US, known_sponsor: true}
+- {name: Cloudflare, ats: greenhouse, slug: cloudflare, country: US, known_sponsor: true}
+- {name: Snowflake, ats: ashby, slug: snowflake, country: US, known_sponsor: true}
+- {name: GitLab, ats: greenhouse, slug: gitlab, country: US, known_sponsor: false}
+- {name: Canonical, ats: greenhouse, slug: canonical, country: GB, known_sponsor: false}
+- {name: Grafana Labs, ats: greenhouse, slug: grafanalabs, country: US, known_sponsor: false}
+- {name: Astronomer, ats: ashby, slug: astronomer, country: US, known_sponsor: false}
