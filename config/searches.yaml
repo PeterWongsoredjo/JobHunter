@@ -1,0 +1,27 @@
+- {query: graduate software engineer in Singapore, country: sg}
+- {query: graduate data engineer in Singapore, country: sg}
+- {query: junior machine learning engineer in Singapore, country: sg}
+- {query: software engineer intern in Singapore, country: sg}
+- {query: data engineer intern in Singapore, country: sg}
+- {query: machine learning intern in Singapore, country: sg}
+- {query: graduate software engineer in Kuala Lumpur, country: my}
+- {query: junior data engineer in Kuala Lumpur, country: my}
+- {query: junior software engineer in Kuala Lumpur, country: my}
+- {query: junior machine learning engineer in Kuala Lumpur, country: my}
+- {query: junior data engineer in Berlin, country: de}
+- {query: junior software engineer in Munich, country: de}
+- {query: graduate software engineer in Berlin, country: de}
+- {query: junior data engineer in Amsterdam, country: nl}
+- {query: junior software engineer in Amsterdam, country: nl}
+- {query: junior machine learning engineer in Amsterdam, country: nl}
+- {query: junior data engineer in London, country: gb}
+- {query: graduate software engineer in London, country: gb}
+- {query: graduate machine learning engineer in London, country: gb}
+- {query: new grad software engineer in New York, country: us}
+- {query: entry level machine learning engineer in San Francisco, country: us}
+- {query: junior data engineer in Toronto, country: ca}
+- {query: junior software engineer in Toronto, country: ca}
+- {query: junior data engineer remote, country: us, remote: true}
+- {query: junior machine learning engineer remote, country: us, remote: true}
+- {query: junior software engineer remote, country: us, remote: true}
+- {query: entry level AI engineer remote, country: us, remote: true}

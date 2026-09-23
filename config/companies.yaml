@@ -1,4 +1,14 @@
 - {name: Xendit, ats: greenhouse, slug: xendit, country: ID, known_sponsor: false}
+- {name: Grab, ats: smartrecruiters, slug: grab, country: SG, known_sponsor: false}
+- {name: Alodokter, ats: smartrecruiters, slug: alodokter, country: ID, known_sponsor: false}
+- {name: BukuWarung, ats: smartrecruiters, slug: bukuwarung, country: ID, known_sponsor: false}
+- {name: Stockbit, ats: smartrecruiters, slug: stockbit, country: ID, known_sponsor: false}
+- {name: GDP Venture, ats: smartrecruiters, slug: gdp, country: ID, known_sponsor: false}
+- {name: Julo, ats: smartrecruiters, slug: julo, country: ID, known_sponsor: false}
+- {name: Sayurbox, ats: smartrecruiters, slug: sayurbox, country: ID, known_sponsor: false}
+- {name: Ajaib, ats: workable, slug: ajaib, country: ID, known_sponsor: false}
+- {name: Amartha, ats: workable, slug: amartha, country: ID, known_sponsor: false}
+- {name: Funding Societies, ats: workable, slug: fundingsocieties, country: SG, known_sponsor: false}
 - {name: Ninja Van, ats: lever, slug: ninjavan, country: SG, known_sponsor: false}
 - {name: GovTech Singapore, ats: greenhouse, slug: govtech, country: SG, known_sponsor: false}
 - {name: Trust Bank, ats: greenhouse, slug: trustbank, country: SG, known_sponsor: false}
