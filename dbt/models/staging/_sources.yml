@@ -1,0 +1,6 @@
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: job_postings
+      - name: companies

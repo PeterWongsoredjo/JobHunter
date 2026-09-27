@@ -1,0 +1,14 @@
+name: job_market
+version: "1.0.0"
+profile: job_market
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+
+models:
+  job_market:
+    staging:
+      +schema: staging
+      +materialized: view

@@ -15,6 +15,9 @@ x-airflow-common: &airflow-common
     PYTHONPATH: /opt/airflow
     AIRFLOW_VAR_RAPIDAPI_KEY: ${RAPIDAPI_KEY}
     AIRFLOW_CONN_WAREHOUSE: postgresql://warehouse:${WAREHOUSE_DB_PASSWORD}@postgres:5432/warehouse
+    WAREHOUSE_DB_PASSWORD: ${WAREHOUSE_DB_PASSWORD}
+    DBT_PROFILES_DIR: /opt/airflow/dbt
+    DBT_PROJECT_DIR: /opt/airflow/dbt
   volumes:
     - ./dags:/opt/airflow/dags
     - ./logs:/opt/airflow/logs
@@ -22,6 +25,7 @@ x-airflow-common: &airflow-common
     - ./pipeline:/opt/airflow/pipeline
     - ./config:/opt/airflow/config
     - ./tests:/opt/airflow/tests
+    - ./dbt:/opt/airflow/dbt
   restart: unless-stopped
   depends_on: &airflow-common-depends-on
     postgres:

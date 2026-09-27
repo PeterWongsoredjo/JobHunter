@@ -1,0 +1,12 @@
+job_market:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: postgres
+      port: 5432
+      user: warehouse
+      password: "{{ env_var('WAREHOUSE_DB_PASSWORD') }}"
+      dbname: warehouse
+      schema: public
+      threads: 4
