@@ -91,11 +91,17 @@ def fetch_job_daily():
             row = load_companies(conn, companies)
         return row
 
+    @task.bash(retries=0, doc_md="Build and test all dbt models (staging → intermediate → marts) for this run date.")
+    def dbt_build(logical_date=None):
+        day = logical_date.in_timezone("Asia/Jakarta").date()
+        return f"cd /opt/airflow/dbt && dbt build --vars '{{run_date: {day}}}'"
+
     company_list = list_companies()
     arbeitnow = fetch_job_arbeitnow()
     companies = fetch_company.expand(company=company_list)
     searches = fetch_search.expand(search=pick_searches())
-    [arbeitnow, companies, searches] >> load_raw()
-    load_companies_to_raw(company_list)
+    raw_loaded = load_raw()
+    [arbeitnow, companies, searches] >> raw_loaded
+    [raw_loaded, load_companies_to_raw(company_list)] >> dbt_build()
 
 fetch_job_daily()

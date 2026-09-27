@@ -10,7 +10,9 @@ EXPECTED_TASKS = {
     "fetch_search",
     "load_raw",
     "load_companies_to_raw",
+    "dbt_build",
 }
+RETRIES = {"fetch_search": 1, "dbt_build": 0}
 
 
 @pytest.fixture(scope="session")
@@ -43,7 +45,11 @@ def test_load_waits_for_every_fetch(dag):
     assert {"fetch_job_arbeitnow", "fetch_company", "fetch_search"} <= upstream
 
 
+def test_dbt_runs_after_both_loads(dag):
+    upstream = dag.get_task("dbt_build").upstream_task_ids
+    assert upstream == {"load_raw", "load_companies_to_raw"}
+
+
 def test_retries(dag):
     for task in dag.tasks:
-        expected = 1 if task.task_id == "fetch_search" else 3
-        assert task.retries == expected, task.task_id
+        assert task.retries == RETRIES.get(task.task_id, 3), task.task_id
