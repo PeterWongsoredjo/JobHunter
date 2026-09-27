@@ -1,0 +1,74 @@
+dimension,field,pattern,label,priority
+role,title,\m(mechanical|electrical|civil|chemical|hardware|sales|pre-?sales|solutions?|support|field|process|quality|manufacturing|construction|structural)\s+engineer,other,10
+role,title,\m(recruit|account|marketing|product manager|designer|sales|counsel|legal|finance|accountant|hr\M|people|customer|operations|analyst),other,15
+role,title,\mdata\s+engineer,data_engineering,20
+role,title,\manalytics\s+engineer,data_engineering,20
+role,title,\m(etl|elt|dataops)\M,data_engineering,20
+role,title,\mdata\s+(platform|infrastructure|warehouse|pipeline),data_engineering,20
+role,title,\mbig\s+data\M,data_engineering,20
+role,title,\mmachine\s+learning\M,ai_ml,30
+role,title,\m(ml|ai|llm|nlp|mlops|genai)\M,ai_ml,30
+role,title,\m(artificial intelligence|deep learning|computer vision)\M,ai_ml,30
+role,title,\mdata\s+scien,ai_ml,30
+role,title,\m(applied|research)\s+scientist\M,ai_ml,30
+role,title,\msoftware\M,software_engineering,40
+role,title,\m(developer|programmer|swe|sde)\M,software_engineering,40
+role,title,\m(back-?end|front-?end|full[- ]?stack|web|mobile|android|ios)\M,software_engineering,40
+role,title,\m(devops|sre|site reliability|platform engineer|cloud engineer|infrastructure engineer|forward deployed engineer)\M,software_engineering,40
+role,title,\m(qa|test|automation)\s+engineer,software_engineering,40
+role,title,\mengineer(ing)?\s+(intern|graduate|trainee)|\m(intern|graduate|junior|new grad)\w*\s+engineer\M,software_engineering,45
+seniority,title,\m(senior|sr\.?|lead|staff|principal|manager|head|director|architect|vp|chief|expert)\M,other,10
+seniority,title,\m(ii|iii|iv|2|3)\s*$,other,10
+seniority,title,\m(intern|internship|interns|magang|praktikum|praktikant|working student|werkstudent|werkstudentin|placement|co-?op)\M,intern,20
+seniority,title,\m(junior|jr\.?|graduate|grad|new grad|entry[- ]level|fresh ?grad\w*|early career|apprentice|trainee|absolvent\w*|berufseinsteiger\w*)\M,entry,30
+seniority,experience,^(internship)$,intern,35
+seniority,experience,^(entry.?level|associate)$,entry,36
+seniority,description,\m(0|1)\s*(-|–|to)\s*(1|2|3)\+?\s*(years|yrs)\M,entry,50
+seniority,description,\m(no (prior )?experience (is )?required|fresh graduates? (are )?welcome)\M,entry,50
+location,location,\m(indonesia|jakarta|bandung|surabaya|yogyakarta|bali|tangerang|bekasi|depok|bogor|semarang|medan|makassar)\M,indonesia,10
+location,location,\m(remote|anywhere|work from home|wfh|home ?based|home ?office|distributed)\M,remote,20
+country,location,\m(indonesia|jakarta|bandung|surabaya|yogyakarta|bali|tangerang|bekasi|depok|bogor)\M,ID,10
+country,location,\msingapore\M,SG,10
+country,location,\m(malaysia|kuala lumpur|selangor|petaling jaya|penang)\M,MY,10
+country,location,\m(japan|tokyo|osaka)\M|東京|日本,JP,10
+country,location,\m(china|shanghai|beijing|shenzhen)\M,CN,10
+country,location,\m(bulgaria|sofia)\M,BG,10
+country,location,\m(hungary|budapest)\M,HU,10
+country,location,\m(thailand|bangkok)\M,TH,10
+country,location,\m(taiwan|taipei)\M,TW,10
+country,location,\m(hong kong)\M,HK,10
+country,location,\m(korea|seoul)\M,KR,10
+country,location,\m(india|bangalore|bengaluru|mumbai|hyderabad|pune|gurgaon|delhi)\M,IN,10
+country,location,\m(philippines|manila)\M,PH,10
+country,location,\m(vietnam|ho chi minh|hanoi)\M,VN,10
+country,location,\m(australia|sydney|melbourne|brisbane)\M,AU,10
+country,location,\m(united kingdom|england|london|manchester|edinburgh|uk)\M,GB,10
+country,location,\m(ireland|dublin)\M,IE,10
+country,location,\m(germany|deutschland|berlin|munich|münchen|hamburg|frankfurt|cologne|köln|stuttgart|düsseldorf|leipzig|karlsruhe|dresden|nuremberg|nürnberg)\M,DE,10
+country,location,\m(netherlands|amsterdam|rotterdam|utrecht|eindhoven|the hague)\M,NL,10
+country,location,\m(france|paris|lyon)\M,FR,10
+country,location,\m(sweden|stockholm)\M,SE,10
+country,location,\m(finland|helsinki)\M,FI,10
+country,location,\m(spain|madrid|barcelona)\M,ES,10
+country,location,\m(portugal|lisbon)\M,PT,10
+country,location,\m(poland|warsaw|krakow)\M,PL,10
+country,location,\m(switzerland|zurich|zürich|geneva)\M,CH,10
+country,location,\m(austria|vienna|wien)\M,AT,10
+country,location,\m(denmark|copenhagen)\M,DK,10
+country,location,\m(canada|toronto|vancouver|montreal)\M,CA,10
+country,location,\m(united states|usa|us|new york|san francisco|seattle|california|texas|boston|chicago|austin|denver|atlanta|washington)\M,US,20
+country,location,\m(brazil|são paulo|sao paulo)\M,BR,10
+country,location,\m(mexico)\M,MX,10
+country,location,\m(united arab emirates|uae|dubai)\M,AE,10
+sponsorship,description,\mno (visa )?sponsorship\M,no,10
+sponsorship,description,\m(not|unable to|cannot|can not|can't|do not|don't|does not|doesn't|will not|won't) (be able to )?(provide |offer |support )?(visa |work permit )?sponsor,no,10
+sponsorship,description,\mwithout (the need for |requiring )?(visa |work permit )?sponsorship\M(?! for an? export),no,10
+sponsorship,description,\msponsorship (is )?not (available|offered|provided|possible)\M,no,10
+sponsorship,description,\mmust (already )?(have|hold|possess) (the |a |valid )?(right|authori[sz]ation|eligibility|permit) to work\M,no,10
+sponsorship,description,\mnot eligible for (visa )?sponsorship\M,no,10
+sponsorship,description,\mvisa sponsorship (is )?(available|provided|offered|possible)\M,yes,20
+sponsorship,description,\m(we|will|can) (can |will )?(provide|offer|support) (visa |work permit )?sponsorship\M,yes,20
+sponsorship,description,\msponsor (your|a|the) (work )?visa\M,yes,20
+sponsorship,description,\mrelocation (support|assistance|package|bonus|allowance)\M,yes,20
+sponsorship,description,\mrelocation (is |will be )?(provided|offered|available|supported)\M,yes,20
+sponsorship,description,\m(visa|work permit|immigration) (support|assistance)\M,yes,20

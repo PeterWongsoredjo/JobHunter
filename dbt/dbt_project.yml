@@ -12,3 +12,10 @@ models:
     staging:
       +schema: staging
       +materialized: view
+    intermediate:
+      +schema: intermediate
+      +materialized: table
+
+seeds:
+  job_market:
+    +schema: seeds

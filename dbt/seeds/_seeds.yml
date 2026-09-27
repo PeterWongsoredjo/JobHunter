@@ -1,0 +1,23 @@
+seeds:
+  - name: classification_rules
+    description: >
+      Keyword rules for classifying jobs. For each job and dimension, the matching rule with the
+      lowest priority wins. Patterns are case-insensitive Postgres regular expressions.
+    config:
+      column_types:
+        dimension: text
+        field: text
+        pattern: text
+        label: text
+        priority: integer
+    columns:
+      - name: dimension
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [role, seniority, location, country, sponsorship]
+      - name: field
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [title, location, experience, description]

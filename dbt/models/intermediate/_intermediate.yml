@@ -1,0 +1,44 @@
+models:
+  - name: int_jobs_unioned
+    description: >
+      All staging sources stacked into one table, with company names and known-sponsor flags filled
+      in, and the same company + title on the same day kept only from the best source
+      (company board > Arbeitnow > JSearch).
+    data_tests: &one_row_per_job_per_day
+      - unique:
+          arguments:
+            column_name: "job_id || '|' || extracted_date"
+    columns:
+      - name: job_id
+        data_tests: [not_null]
+      - name: title
+        data_tests: [not_null]
+      - name: url
+        data_tests: [not_null]
+
+  - name: int_jobs_classified
+    description: >
+      Every job with role, seniority, location group and sponsorship labels from the
+      classification_rules seed.
+    data_tests: *one_row_per_job_per_day
+    columns:
+      - name: role_category
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [data_engineering, ai_ml, software_engineering, other]
+      - name: seniority
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [intern, entry, other]
+      - name: location_group
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [indonesia, remote, abroad]
+      - name: sponsorship
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["yes", "no", unknown]
