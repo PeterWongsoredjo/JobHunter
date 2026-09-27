@@ -7,6 +7,9 @@ macro-paths: ["macros"]
 seed-paths: ["seeds"]
 test-paths: ["tests"]
 
+on-run-end:
+  - "grant usage on schema marts to metabase"
+
 models:
   job_market:
     staging:
@@ -18,6 +21,8 @@ models:
     marts:
       +schema: marts
       +materialized: view
+      +grants:
+        select: [metabase]
 
 seeds:
   job_market:
