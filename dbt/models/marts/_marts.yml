@@ -1,0 +1,26 @@
+models:
+  - name: fct_jobs
+    description: >
+      One row per job ever seen, with first_seen, last_seen and is_active. A job is active if it was
+      seen on the latest day, or if its board or search was not fetched that day.
+    columns:
+      - name: job_id
+        data_tests: [unique, not_null]
+      - name: title
+        data_tests: [not_null]
+      - name: url
+        data_tests: [not_null]
+      - name: first_seen
+        data_tests: [not_null]
+      - name: last_seen
+        data_tests: [not_null]
+      - name: is_active
+        data_tests: [not_null]
+
+  - name: relevant_jobs
+    description: >
+      Active data, AI/ML and software jobs at intern or entry level that are in Indonesia, remote,
+      or abroad with sponsorship (stated, or a known sponsor that does not rule it out).
+
+  - name: review_jobs
+    description: Active early-career tech jobs abroad where sponsorship is unknown, for manual review.
