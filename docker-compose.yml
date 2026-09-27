@@ -21,6 +21,7 @@ x-airflow-common: &airflow-common
     - ./data:/opt/airflow/data
     - ./pipeline:/opt/airflow/pipeline
     - ./config:/opt/airflow/config
+    - ./tests:/opt/airflow/tests
   restart: unless-stopped
   depends_on: &airflow-common-depends-on
     postgres:
